@@ -1,0 +1,367 @@
+   
+   
+   body {
+      font-size: 14px;
+      background: none;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .col {
+      border: 1px solid #6c6c6c;
+      padding: 12px;
+    }
+
+    .field {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+      border-bottom: 1px solid black;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .buttons span {
+      padding: 6px 10px;
+      font-size: 13px;
+      background: #f8f9fa;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      cursor: grab;
+      user-select: none;
+      transition: all 0.2s ease;
+    }
+
+    .buttons span:hover {
+      background: #0d6efd;
+      color: #fff;
+      border-color: #0d6efd;
+    }
+
+    .buttons span:active {
+      cursor: grabbing;
+      background: #0b5ed7;
+      color: #fff;
+    }
+
+    .car-container {
+      text-align: center;
+    }
+
+    .car-diagram {
+      position: relative;
+    }
+
+    .marker {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: red;
+      border-radius: 50%;
+      display: none;
+    }
+
+    label {
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: 14px;
+    }
+
+    input[type="text"] {
+      border: none;
+      flex: 1;
+      padding: 3px 6px;
+      background: transparent;
+      font-size: 14px;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+    }
+
+    .work-table {
+      border: 1px solid #000;
+      border-collapse: collapse;
+      height: 10%;
+    }
+
+    .work-table th,
+    .work-table td {
+      border: 1px solid #000;
+      padding: 0px;
+      font-size: 14px;
+    }
+
+    .work-table th {
+      background: #f2f2f2;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .work-input {
+      width: 40% !important;
+      border: none;
+      outline: none;
+      padding: 0px;
+      font-size: 10px;
+      background: transparent;
+    }
+
+    .work-input:focus {
+      border-bottom: 1px solid #0d6efd;
+    }
+
+    /* === Fix Section Alignment === */
+    /* .row.per {
+        align-items: stretch !important;
+      } */
+
+    .work-section,
+    .car-section {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .car-section .car-container {
+      flex: 1;
+    }
+
+    .small-table {
+      width: 100%;
+      border: 1px solid #000;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    .small-table td {
+      border: 1px solid #000;
+      text-align: center;
+      padding: 2px;
+      font-size: 11px;
+    }
+
+    /* .yesnoheading {
+        background: #f2f2f2;
+        font-weight: 600;
+      }
+
+      .yesno {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+      } */
+
+    /* ===== YES/NO + AUTHORIZED BUTTONS ===== */
+    .yesno {
+      display: flex;
+      justify-content: center;
+      gap: 3px;
+      margin: 5px;
+    }
+
+    .yesno button,
+    .btn-authorize {
+      border: 0.5px solid #999;
+      padding: 0px 6px;
+      border-radius: 5px;
+      background: #faf8f8;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .yesnoheading {
+      padding: 5px !important;
+    }
+
+    /* Active YES */
+    .yesno button.active-yes,
+    .btn-authorize.authorized {
+      background: #28a745;
+      color: white;
+      border-color: #28a745;
+    }
+
+    /* Active NO */
+    .yesno button.active-no {
+      background: #dc3545;
+      color: white;
+      border-color: #dc3545;
+    }
+
+    .everCol label {
+      display: block;
+      margin-bottom: 8px;
+
+    }
+
+    .inputWithBorde {
+      border-radius: 4px;
+      border: none !important;
+      padding: 3px 6px;
+      margin-left: 5px;
+    }
+
+    .typeText input {
+      border: 1px solid gray !important;
+    }
+
+    /* 
+      .btn-yes,
+      .btn-no {
+        padding: 4px 10px;
+        font-size: 12px;
+        border: 1px solid #aaa;
+        background: #fff;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .btn-yes:hover {
+        background: #0d6efd;
+        color: #fff;
+        border-color: #0d6efd;
+      }
+
+      .btn-no:hover {
+        background: #dc3545;
+        color: #fff;
+        border-color: #dc3545;
+      } */
+
+    .note {
+      color: red;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .services {
+      width: 65%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px 15px;
+    }
+
+    .services label {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .right-box {
+      width: 32%;
+      border: 1px solid #ccc;
+      padding: 0px;
+      box-sizing: border-box;
+    }
+
+    .signature-box {
+      border: 1px solid #000;
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    .field-enable {
+      color: green;
+      font-weight: 600;
+    }
+
+    .auto-note {
+      color: red;
+      font-size: 10px;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      accent-color: #008cff;
+    }
+
+    .inner-css {
+      border: none;
+      outline: none;
+      width: 100%;
+    }
+
+    .inner-css-extra {
+      border: none;
+      outline: none;
+      width: 100%;
+    }
+
+    .work-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .left-section {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .work-section {
+      flex: 1;
+    }
+
+    .NoTd {
+      width: 10%;
+    }
+
+    .letside td {
+      padding: 0px;
+    }
+
+    #carSection span {
+      background: #d9e9ff;
+      border: 0.5px solid #a3bfff;
+      border-radius: 15px;
+      padding: 4px 5px;
+      font-size: 12px;
+      cursor: grab;
+      user-select: none;
+      margin: -1px;
+      display: inline-block;
+      position: relative;
+    }
+
+    #carSection span:hover {
+      background: #a3bfff;
+      color: white;
+    }
+
+
+    .customCol {
+      width: 13% !important;
+    }
+
+    .nextCostumCol {
+      width: 15.333333%;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+
+    }
+
+    .f label input {
+      border: 1px solid grey;
+      margin-left: 4px;
+    }
